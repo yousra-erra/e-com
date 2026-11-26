@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="config-ms" />
+        <module name="gatway-ms" />
+        <module name="discovery-ms" />
+      </profile>
+      <profile name="Annotation profile for produits-ms" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="produits-ms" />
+        <module name="commande-ms" />
+        <module name="client-ms" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="clients-ms" target="17" />
+      <module name="discovery-ms.main" target="17" />
+      <module name="discovery-ms.test" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="client-ms" options="-parameters" />
+      <module name="clients-ms" options="-parameters" />
+      <module name="commande-ms" options="-parameters" />
+      <module name="config-ms" options="-parameters" />
+      <module name="discovery-ms" options="-parameters" />
+      <module name="discovery-ms.main" options="-parameters" />
+      <module name="discovery-ms.test" options="-parameters" />
+      <module name="gatway-ms" options="-parameters" />
+      <module name="produits-ms" options="-parameters" />
+    </option>
+  </component>
+</project>
